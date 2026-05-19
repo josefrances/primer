@@ -1,0 +1,43 @@
+table.dataTable thead .sorting:before, table.dataTable thead .sorting:after, 
+            table.dataTable thead .sorting_asc:before,table.dataTable thead .sorting_asc:after,
+            table.dataTable thead .sorting_desc:before,table.dataTable thead .sorting_desc:after{margin-top: -48px !important;}
+            /*table.table-bordered.dataTable td:last-child, table.table-bordered.dataTable td:last-child{padding-top: 2px !important}
+            /*
+            table tr td .form-filter{display: none !important}
+		    #buscar{display:none !important;}
+		    .filter-cancel{display: none !important;}
+            */
+		    table tbody tr td button i{margin-right: 7px;}
+		    .pagination{margin-top: 20px !important}
+
+		    table.dataTable thead .sorting:before, table.dataTable thead .sorting_asc:before, table.dataTable thead .sorting_desc:before, table.dataTable thead .sorting_asc_disabled:before, table.dataTable thead .sorting_desc_disabled:before{top:20px !important;color: #333;opacity: 1px !important}
+		    table.dataTable thead .sorting:after, table.dataTable thead .sorting_asc:after, table.dataTable thead .sorting_desc:after, table.dataTable thead .sorting_asc_disabled:after, table.dataTable thead .sorting_desc_disabled:after{top:20px !important;color: #333;opacity: 1px !important}
+		    table .filter{background: #f9f9f9;}
+
+		    table tbody tr td i{font-size: 14px !important;}
+		    .fa-pen-square{color:#222 !important;}
+		    .fa-pen-square:hover{color:#d3771b !important;}
+		    .fa-trash{color:#222 !important;}
+		    .fa-trash:hover{color:red !important;}
+
+		    .pagination li a{font-size: 14px;padding: 5px 10px;border: 1px solid #fff;background: #ffffffff;color: white;}
+		    .pagination li a:hover{background: #e7b80d;}
+		    .pagination .active a{background: #777}
+
+            #datatable_usuarios th:before, #datatable_usuarios th:after{display: none !important} /*oculta las flechas de ordenación*/
+            #datatable_usuarios th, #datatable_usuarios td{text-align: center;font-size: 16px;}
+
+
+/* MODAL USUARIOS ADMIN */
+
+.meta{
+    margin-top: 10px;
+    font-size: 13px;
+    color:#444;
+    display:none;
+    text-align:left;
+    background:#f7f7f7;
+    padding:10px;
+    border-radius:12px;
+}
+.meta a{ word-break: break-all; }

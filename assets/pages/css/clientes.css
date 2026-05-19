@@ -1,0 +1,70 @@
+table.dataTable thead .sorting:before, table.dataTable thead .sorting:after, 
+table.dataTable thead .sorting_asc:before,table.dataTable thead .sorting_asc:after,
+table.dataTable thead .sorting_desc:before,table.dataTable thead .sorting_desc:after{margin-top: -48px !important;}
+/*
+table tr td .form-filter{display: none !important}
+#buscar{display:none !important;}
+.filter-cancel{display: none !important;}
+*/
+table tbody tr td button i{margin-right: 7px;}
+.pagination{margin-top: 20px !important}
+
+table.dataTable thead .sorting:before, table.dataTable thead .sorting_asc:before, table.dataTable thead .sorting_desc:before, table.dataTable thead .sorting_asc_disabled:before, table.dataTable thead .sorting_desc_disabled:before{top:20px !important;color: #333;opacity: 1px !important}
+table.dataTable thead .sorting:after, table.dataTable thead .sorting_asc:after, table.dataTable thead .sorting_desc:after, table.dataTable thead .sorting_asc_disabled:after, table.dataTable thead .sorting_desc_disabled:after{top:20px !important;color: #333;opacity: 1px !important}
+table .filter{background: #f9f9f9;}
+
+table tbody tr td i{font-size: 14px !important;}
+.fa-pen-square{color:#222 !important;}
+.fa-pen-square:hover{color:#d3771b !important;}
+.fa-trash{color:#222 !important;}
+.fa-trash:hover{color:red !important;}
+
+.pagination li a{font-size: 14px;padding: 5px 10px;border: 1px solid #fff;background: #bbb;color: white;}
+.pagination li a:hover{background: #888;}
+.pagination .active a{background: #777}
+
+
+/*#datatable_clientes th{text-align: center !important;padding: 0 8px !important;line-height: 18px !important;}*/
+
+label{font-size: 15px !important;}
+
+table.dataTable thead .sorting:before, table.dataTable thead .sorting:after, table.dataTable thead .sorting_asc:before, table.dataTable thead .sorting_asc:after, table.dataTable thead .sorting_desc:before, table.dataTable thead .sorting_desc:after{margin-top: -10px !important;display: none !important}
+
+
+.btn-view-cliente{margin-right:5px;font-size:16px;width: 38px;}
+.btn-borrar-cliente{margin-right:5px;font-size:16px;width: 38px;padding-left: 12px;}
+.btn-trabajarcomo-usuario{width: 36px;font-size: 16px;height: 38px;}
+
+@media (max-width: 1410px) {
+     .btn-view-cliente, .btn-borrar-cliente{margin: 0 !important;}
+}
+
+#renovacion_verde{
+          float: left;
+     width: 100%;
+     padding: 10px 10px;
+     margin: 0;
+     color: #FFF;
+     text-align: center;
+     background-color: green;
+     }
+     #renovacion_amarillo{
+          float: left;
+     width: 100%;
+     padding: 10px 10px;
+     margin: 0;
+     text-align: center;
+     background-color: #9dff00;
+     }
+     #renovacion_rojo{
+          float: left;
+     width: 100%;
+     padding: 10px 10px;
+     margin: 0;
+     color: #FFF;
+     text-align: center;
+     background-color: #ed0202;
+     }
+     #renovacion p{
+     margin: 0;
+     }

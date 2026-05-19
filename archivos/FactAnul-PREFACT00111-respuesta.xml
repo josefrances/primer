@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/">
+  <env:Header/>
+  <env:Body Id="Body">
+    <tikR:RespuestaRegFactuSistemaFacturacion xmlns:tikR="https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/RespuestaSuministro.xsd" xmlns:tik="https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/SuministroInformacion.xsd">
+      <tikR:CSV>A-MEYAQ9ZAE8H5QX</tikR:CSV>
+      <tikR:DatosPresentacion>
+        <tik:NIFPresentador>48538415C</tik:NIFPresentador>
+        <tik:TimestampPresentacion>2026-02-11T17:50:23+01:00</tik:TimestampPresentacion>
+      </tikR:DatosPresentacion>
+      <tikR:Cabecera>
+        <tik:ObligadoEmision>
+          <tik:NombreRazon>Marcos Sepulcre Ribes</tik:NombreRazon>
+          <tik:NIF>48538415C</tik:NIF>
+        </tik:ObligadoEmision>
+      </tikR:Cabecera>
+      <tikR:TiempoEsperaEnvio>60</tikR:TiempoEsperaEnvio>
+      <tikR:EstadoEnvio>ParcialmenteCorrecto</tikR:EstadoEnvio>
+      <tikR:RespuestaLinea>
+        <tikR:IDFactura>
+          <tik:IDEmisorFactura>48538415C</tik:IDEmisorFactura>
+          <tik:NumSerieFactura>PREFACT00111</tik:NumSerieFactura>
+          <tik:FechaExpedicionFactura>11-02-2026</tik:FechaExpedicionFactura>
+        </tikR:IDFactura>
+        <tikR:Operacion>
+          <tik:TipoOperacion>Anulacion</tik:TipoOperacion>
+        </tikR:Operacion>
+        <tikR:EstadoRegistro>AceptadoConErrores</tikR:EstadoRegistro>
+        <tikR:CodigoErrorRegistro>2000</tikR:CodigoErrorRegistro>
+        <tikR:DescripcionErrorRegistro>El cálculo de la huella suministrada es incorrecta.  
+ Datos de entrada cálculo huella: 
+IDEmisorFacturaAnulada=48538415C&amp;NumSerieFacturaAnulada=PREFACT00111&amp;FechaExpedicionFacturaAnulada=11-02-2026&amp;Huella=D6B25488039209EC4C67F420E344753C750283D27FB43B8F74038D0EC3157C0B&amp;FechaHoraHusoGenRegistro=2026-02-11T17:50:23+01:00
+ Huella calculada: 8765ED7E039F6A41EB592BF7FFD0AAF80FD7653E3777F5143AA9672A31BB0978</tikR:DescripcionErrorRegistro>
+      </tikR:RespuestaLinea>
+    </tikR:RespuestaRegFactuSistemaFacturacion>
+  </env:Body>
+</env:Envelope>

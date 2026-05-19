@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/">
+  <env:Header/>
+  <env:Body Id="Body">
+    <tikLRRC:RespuestaConsultaFactuSistemaFacturacion xmlns:tik="https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/SuministroInformacion.xsd" xmlns:tikLRRC="https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/RespuestaConsultaLR.xsd">
+      <tikLRRC:Cabecera>
+        <tik:IDVersion>1.0</tik:IDVersion>
+        <tik:ObligadoEmision>
+          <tik:NombreRazon>Clara Sepulcre Ribes</tik:NombreRazon>
+          <tik:NIF>48577160X</tik:NIF>
+        </tik:ObligadoEmision>
+      </tikLRRC:Cabecera>
+      <tikLRRC:PeriodoImputacion>
+        <tikLRRC:Ejercicio>2026</tikLRRC:Ejercicio>
+        <tikLRRC:Periodo>02</tikLRRC:Periodo>
+      </tikLRRC:PeriodoImputacion>
+      <tikLRRC:IndicadorPaginacion>N</tikLRRC:IndicadorPaginacion>
+      <tikLRRC:ResultadoConsulta>ConDatos</tikLRRC:ResultadoConsulta>
+      <tikLRRC:RegistroRespuestaConsultaFactuSistemaFacturacion>
+        <tikLRRC:IDFactura>
+          <tik:IDEmisorFactura>48577160X</tik:IDEmisorFactura>
+          <tik:NumSerieFactura>Factura_cs00001</tik:NumSerieFactura>
+          <tik:FechaExpedicionFactura>23-02-2026</tik:FechaExpedicionFactura>
+        </tikLRRC:IDFactura>
+        <tikLRRC:DatosRegistroFacturacion>
+          <tikLRRC:Subsanacion>S</tikLRRC:Subsanacion>
+          <tikLRRC:TipoFactura>F1</tikLRRC:TipoFactura>
+          <tikLRRC:DescripcionOperacion>Mensualidad Clara Sepulcre</tikLRRC:DescripcionOperacion>
+          <tikLRRC:Destinatarios>
+            <tikLRRC:IDDestinatario>
+              <tik:NombreRazon>Marcos Sepulcre Ribes</tik:NombreRazon>
+              <tik:NIF>48538415C</tik:NIF>
+            </tikLRRC:IDDestinatario>
+          </tikLRRC:Destinatarios>
+          <tikLRRC:Desglose>
+            <tik:DetalleDesglose>
+              <tik:ClaveRegimen>01</tik:ClaveRegimen>
+              <tik:CalificacionOperacion>S1</tik:CalificacionOperacion>
+              <tik:TipoImpositivo>21</tik:TipoImpositivo>
+              <tik:BaseImponibleOimporteNoSujeto>76</tik:BaseImponibleOimporteNoSujeto>
+              <tik:CuotaRepercutida>15.96</tik:CuotaRepercutida>
+            </tik:DetalleDesglose>
+          </tikLRRC:Desglose>
+          <tikLRRC:CuotaTotal>15.96</tikLRRC:CuotaTotal>
+          <tikLRRC:ImporteTotal>91.96</tikLRRC:ImporteTotal>
+          <tikLRRC:Encadenamiento>
+            <tikLRRC:RegistroAnterior>
+              <tik:IDEmisorFactura>48577160X</tik:IDEmisorFactura>
+              <tik:NumSerieFactura>Factura_cs00001</tik:NumSerieFactura>
+              <tik:FechaExpedicionFactura>23-02-2026</tik:FechaExpedicionFactura>
+              <tik:Huella>7CBB754EBBF29BE89EF8F5AD3964DE33B58B761EAD8FA5024CF2AC4BA4FD0060</tik:Huella>
+            </tikLRRC:RegistroAnterior>
+          </tikLRRC:Encadenamiento>
+          <tikLRRC:FechaHoraHusoGenRegistro>2026-02-24T18:26:41+01:00</tikLRRC:FechaHoraHusoGenRegistro>
+          <tikLRRC:TipoHuella>01</tikLRRC:TipoHuella>
+          <tikLRRC:Huella>39D233623472D32757D88AC4078D7ED89FBAA86825724CF58A4DA8C761B8145B</tikLRRC:Huella>
+        </tikLRRC:DatosRegistroFacturacion>
+        <tikLRRC:DatosPresentacion>
+          <tik:NIFPresentador>48577160X</tik:NIFPresentador>
+          <tik:TimestampPresentacion>2026-02-24T18:05:41+01:00</tik:TimestampPresentacion>
+          <tik:IdPeticion>20260224182641670011</tik:IdPeticion>
+        </tikLRRC:DatosPresentacion>
+        <tikLRRC:EstadoRegistro>
+          <tikLRRC:TimestampUltimaModificacion>2026-02-24T18:26:41+01:00</tikLRRC:TimestampUltimaModificacion>
+          <tikLRRC:EstadoRegistro>Correcto</tikLRRC:EstadoRegistro>
+        </tikLRRC:EstadoRegistro>
+      </tikLRRC:RegistroRespuestaConsultaFactuSistemaFacturacion>
+    </tikLRRC:RespuestaConsultaFactuSistemaFacturacion>
+  </env:Body>
+</env:Envelope>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+                    <soapenv:Envelope xmlns:soapenv='http://schemas.xmlsoap.org/soap/envelope/' 
+                    xmlns:con='https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/ConsultaLR.xsd' 
+                    xmlns:sum='https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/SuministroInformacion.xsd'>
+                   <soapenv:Header/>
+                   <soapenv:Body>
+                      <con:ConsultaFactuSistemaFacturacion>
+                         <!-- 1. Cabecera: Quién consulta -->
+                         <con:Cabecera>
+                            <sum:IDVersion>1.0</sum:IDVersion>
+                            <sum:ObligadoEmision>
+                               <sum:NombreRazon>Marcos Sepulcre Ribes</sum:NombreRazon>
+                               <sum:NIF>48538415C</sum:NIF>
+                            </sum:ObligadoEmision>
+                         </con:Cabecera>
+                         
+                         <!-- 2. Filtro: Qué factura buscamos -->
+                         <con:FiltroConsulta>
+                            <con:PeriodoImputacion>
+                                    <sum:Ejercicio>2026</sum:Ejercicio>
+                                    <sum:Periodo>03</sum:Periodo>
+                            </con:PeriodoImputacion>
+                             <con:NumSerieFactura>PREFACT00126</con:NumSerieFactura>
+                             <con:FechaExpedicionFactura>17-03-2026</con:FechaExpedicionFactura>
+                         </con:FiltroConsulta>
+                      </con:ConsultaFactuSistemaFacturacion>
+                   </soapenv:Body>
+                </soapenv:Envelope>

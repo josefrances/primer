@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/">
+  <env:Header/>
+  <env:Body Id="Body">
+    <tikR:RespuestaRegFactuSistemaFacturacion xmlns:tikR="https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/RespuestaSuministro.xsd" xmlns:tik="https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/tike/cont/ws/SuministroInformacion.xsd">
+      <tikR:CSV>A-5KVAV8ZV49MAEL</tikR:CSV>
+      <tikR:DatosPresentacion>
+        <tik:NIFPresentador>48577160X</tik:NIFPresentador>
+        <tik:TimestampPresentacion>2026-02-24T18:05:41+01:00</tik:TimestampPresentacion>
+      </tikR:DatosPresentacion>
+      <tikR:Cabecera>
+        <tik:ObligadoEmision>
+          <tik:NombreRazon>Clara Sepulcre Ribes</tik:NombreRazon>
+          <tik:NIF>48577160X</tik:NIF>
+        </tik:ObligadoEmision>
+      </tikR:Cabecera>
+      <tikR:TiempoEsperaEnvio>60</tikR:TiempoEsperaEnvio>
+      <tikR:EstadoEnvio>ParcialmenteCorrecto</tikR:EstadoEnvio>
+      <tikR:RespuestaLinea>
+        <tikR:IDFactura>
+          <tik:IDEmisorFactura>48577160X</tik:IDEmisorFactura>
+          <tik:NumSerieFactura>Factura_cs00001</tik:NumSerieFactura>
+          <tik:FechaExpedicionFactura>23-02-2026</tik:FechaExpedicionFactura>
+        </tikR:IDFactura>
+        <tikR:Operacion>
+          <tik:TipoOperacion>Alta</tik:TipoOperacion>
+        </tikR:Operacion>
+        <tikR:EstadoRegistro>AceptadoConErrores</tikR:EstadoRegistro>
+        <tikR:CodigoErrorRegistro>2000</tikR:CodigoErrorRegistro>
+        <tikR:DescripcionErrorRegistro>El cálculo de la huella suministrada es incorrecta.  
+ Datos de entrada cálculo huella: 
+IDEmisorFactura=48577160X&amp;NumSerieFactura=Factura_cs00001&amp;FechaExpedicionFactura=23-02-2026&amp;TipoFactura=F1&amp;CuotaTotal=7.98&amp;ImporteTotal=45.98&amp;Huella=&amp;FechaHoraHusoGenRegistro=2026-02-24T18:05:41+01:00
+ Huella calculada: 9566A3B67F3119C10F61CBFD135DFA252B53F56E00328022A8B7A05E433441E5</tikR:DescripcionErrorRegistro>
+      </tikR:RespuestaLinea>
+    </tikR:RespuestaRegFactuSistemaFacturacion>
+  </env:Body>
+</env:Envelope>

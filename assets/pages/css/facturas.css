@@ -1,0 +1,58 @@
+            
+            table.dataTable thead .sorting:before, table.dataTable thead .sorting:after, 
+            table.dataTable thead .sorting_asc:before,table.dataTable thead .sorting_asc:after,
+            table.dataTable thead .sorting_desc:before,table.dataTable thead .sorting_desc:after{margin-top: -48px !important;}
+            table.table-bordered.dataTable td:last-child, table.table-bordered.dataTable td:last-child{padding-top: 2px !important}
+            /*
+            table tr td .form-filter{display: none !important}
+		    #buscar{display:none !important;}
+		    .filter-cancel{display: none !important;}
+            */
+		    table tbody tr td button i{margin-right: 7px;}
+		    .pagination{margin-top: 20px !important}
+
+		    table.dataTable thead .sorting:before, table.dataTable thead .sorting_asc:before, table.dataTable thead .sorting_desc:before, table.dataTable thead .sorting_asc_disabled:before, table.dataTable thead .sorting_desc_disabled:before{top:20px !important;color: #333;opacity: 1px !important}
+		    table.dataTable thead .sorting:after, table.dataTable thead .sorting_asc:after, table.dataTable thead .sorting_desc:after, table.dataTable thead .sorting_asc_disabled:after, table.dataTable thead .sorting_desc_disabled:after{top:20px !important;color: #333;opacity: 1px !important}
+		    table .filter{background: #f9f9f9;}
+
+		    table tbody tr td i{font-size: 14px !important;}
+		    .fa-pen-square{color:#222 !important;}
+		    .fa-pen-square:hover{color:#d3771b !important;}
+		    .fa-trash{color:#222 !important;}
+		    .fa-trash:hover{color:red !important;}
+
+		    .pagination li a{font-size: 14px;padding: 5px 10px;border: 1px solid #fff;background: #bbb;color: white;}
+		    .pagination li a:hover{background: #888;}
+		    .pagination .active a{background: #777}
+
+
+            .table-bordered thead th, .table-bordered thead tr {
+                border-bottom-width: 2px;
+                padding: 10px 0;
+                text-align: center;
+            }
+
+            #datatable_facturas td{text-align: center;}
+
+            label{font-size: 15px !important;}
+            #datatable_facturas tbody td{text-transform: uppercase !important}
+
+           
+
+            .btn-view-facturaEmails{margin-right:5px;font-size:16px;width: 38px;}
+            .btn-anular-factura {margin-right:5px;font-size:16px;width: 38px;}
+            .btn-view-factura {margin-right:5px;font-size:16px;width: 38px;}
+            
+/* FACTURAS MODAL */
+
+#modal_factura label{font-size: 18px;}
+    #modal_factura .col-md-2{width: 14% !important}
+    #modal_factura #datatable_ordenes_factura th{font-size: 20px;text-align: center;padding: 0 !important}
+    #modal_factura #datatable_ordenes_factura thead td input{font-size: 20px;height: 40px !important;}
+    #modal_factura #datatable_ordenes_factura_length{display: none !important}
+    #modal_factura #datatable_ordenes_factura_wrapper .col-md-12 .pagination-panel{display: none !important}
+    #modal_factura .dataTables_length select{height: 30px !important}
+    #modal_factura table.table-bordered.dataTable tbody td{text-align: center !important;font-size: 20px !important}
+    #datatable_ordenes_factura_info{display: none !important}
+    .fechaRoja{color:red !important;}
+    .fechaAzul{color:#0086ec !important;}
